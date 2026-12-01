@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">MB Tv Lock</string>
+    <string name="accessibility_service_label">MB Tv Lock Koruma Servisi</string>
+    <string name="accessibility_service_description">Kilitli uygulamalar açıldığında 4 haneli PIN ekranını göstermek için yalnızca açık olan uygulamanın paket adını kontrol eder.</string>
+
+    <string name="status_service_active">Koruma Aktif</string>
+    <string name="status_service_paused">Koruma Duraklatıldı</string>
+    <string name="status_service_needs_permission">Erişilebilirlik İzni Gerekli</string>
+
+    <string name="btn_enable_accessibility">Erişilebilirlik İzni</string>
+    <string name="btn_change_pin">PIN Değiştir</string>
+    <string name="btn_toggle_protection_on">Korumayı Kapat</string>
+    <string name="btn_toggle_protection_off">Korumayı Aç</string>
+    <string name="btn_filter_all">Tümü</string>
+    <string name="btn_filter_locked">Kilitliler</string>
+    <string name="btn_show_system">Sistem: Kapalı</string>
+    <string name="btn_show_system_on">Sistem: Açık</string>
+
+    <string name="pin_setup_title_first">4 Haneli PIN Belirleyin</string>
+    <string name="pin_setup_subtitle_first">Kumandadaki rakamları veya ekrandaki tuşları kullanın</string>
+    <string name="pin_setup_title_confirm">PIN Kodunu Tekrar Girin</string>
+    <string name="pin_setup_subtitle_confirm">Onaylamak için aynı 4 haneli PIN kodunu girin</string>
+    <string name="pin_setup_mismatch">PIN kodları eşleşmedi. Tekrar deneyin.</string>
+    <string name="pin_setup_saved">PIN kaydedildi</string>
+
+    <string name="lock_title_app_access">MB Tv Lock</string>
+    <string name="lock_subtitle_app_access">Ayarlara erişmek için 4 haneli PIN girin</string>
+    <string name="lock_subtitle_app_locked">%1$s kilitli. Açmak için PIN girin</string>
+    <string name="lock_wrong_pin">Hatalı PIN! Tekrar deneyin.</string>
+    <string name="lock_hint_remote">İpucu: Kumandanın 0-9 tuşlarını doğrudan kullanabilirsiniz</string>
+
+    <string name="badge_locked">KİLİTLİ</string>
+    <string name="badge_unlocked">AÇIK</string>
+    <string name="empty_locked_list">Henüz kilitli uygulama yok.\nTümü sekmesinden kilitlemek istediğiniz uygulamaları seçin.</string>
+    <string name="locked_count_format">%1$d uygulama kilitli</string>
+
+    <string name="accessibility_help_title">Erişilebilirlik İzni Nasıl Verilir?</string>
+    <string name="accessibility_help_message">1. Ayarlar açıldığında "Erişilebilirlik" menüsüne gidin.\n2. "MB Tv Lock Koruma Servisi" seçeneğini bulun ve AÇIK yapın.\n\nNot: Cihazınızda Erişilebilirlik menüsü gizliyse bilgisayardan şu ADB komutunu çalıştırabilirsiniz:\n\nadb shell settings put secure enabled_accessibility_services com.tvapplock/com.tvapplock.service.AppLockAccessibilityService\nadb shell settings put secure accessibility_enabled 1</string>
+    <string name="btn_open_settings">Ayarları Aç</string>
+    <string name="btn_close">Kapat</string>
+</resources>
