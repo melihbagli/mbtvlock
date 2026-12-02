@@ -39,4 +39,6 @@
     <string name="accessibility_help_message">1. Ayarlar açıldığında "Erişilebilirlik" menüsüne gidin.\n2. "MB Tv Lock Koruma Servisi" seçeneğini bulun ve AÇIK yapın.\n\nNot: Cihazınızda Erişilebilirlik menüsü gizliyse bilgisayardan şu ADB komutunu çalıştırabilirsiniz:\n\nadb shell settings put secure enabled_accessibility_services com.tvapplock/com.tvapplock.service.AppLockAccessibilityService\nadb shell settings put secure accessibility_enabled 1</string>
     <string name="btn_open_settings">Ayarları Aç</string>
     <string name="btn_close">Kapat</string>
+    <string name="footer_developer_name">Melih Bağlı</string>
+    <string name="footer_company_name">Melih Bilgisayar İletişim ve Elektronik</string>
 </resources>
